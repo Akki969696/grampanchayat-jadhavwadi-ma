@@ -43,14 +43,16 @@ export const VILLAGE_INFO = {
   anganwadiCount: '२',
 } as const;
 
+const assetUrl = (path: string) => `${import.meta.env.BASE_URL}${path.replace(/^\//, '')}`;
+
 export const VILLAGE_IMAGES = {
-  grampanchayatOffice: '/assets/aistudio/grampanchayat_office_upright.jpg',
-  ganeshNagnathTemple: '/assets/aistudio/WhatsApp_Image_2026-12-23_at_15.39.10_3a75ac12.jpeg',
-  marutiTemple: '/assets/aistudio/WhatsApp_Image_2026-12-23_at_15.46.50_26d89139.jpeg',
-  school: '/assets/aistudio/WhatsApp_Image_2026-12-23_at_15.09.11_f259e247.jpeg',
-  anganwadi: '/assets/aistudio/WhatsApp_Image_2026-12-23_at_15.09.35_c8e5ba6d.jpeg',
-  anganwadiActivity1: '/assets/aistudio/WhatsApp_Image_2026-12-23_at_15.54.44_6c476684.jpeg',
-  anganwadiActivity2: '/assets/aistudio/WhatsApp_Image_2026-12-23_at_15.55.05_18f07f6e.jpeg',
+  grampanchayatOffice: assetUrl('/assets/aistudio/grampanchayat_office_upright.jpg'),
+  ganeshNagnathTemple: assetUrl('/assets/aistudio/WhatsApp_Image_2026-12-23_at_15.39.10_3a75ac12.jpeg'),
+  marutiTemple: assetUrl('/assets/aistudio/WhatsApp_Image_2026-12-23_at_15.46.50_26d89139.jpeg'),
+  school: assetUrl('/assets/aistudio/WhatsApp_Image_2026-12-23_at_15.09.11_f259e247.jpeg'),
+  anganwadi: assetUrl('/assets/aistudio/WhatsApp_Image_2026-12-23_at_15.09.35_c8e5ba6d.jpeg'),
+  anganwadiActivity1: assetUrl('/assets/aistudio/WhatsApp_Image_2026-12-23_at_15.54.44_6c476684.jpeg'),
+  anganwadiActivity2: assetUrl('/assets/aistudio/WhatsApp_Image_2026-12-23_at_15.55.05_18f07f6e.jpeg'),
 } as const;
 
 export interface OfficialMember {
